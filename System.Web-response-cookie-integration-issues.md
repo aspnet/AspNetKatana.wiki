@@ -24,6 +24,7 @@ Workarounds fall into two categories. One is to re-configure System.Web so it av
                 CookieManager = new SystemWebCookieManager()
             });
 ```
+* Katana 4.0.0 has several [implementations](https://github.com/aspnet/AspNetKatana/commit/49b78c0874587832e01ba8cad23d9ce8e4f78f19) of ICookieManager available. Older versions can use the following:
 ```
     public class SystemWebCookieManager : ICookieManager
     {

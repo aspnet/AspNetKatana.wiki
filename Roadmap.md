@@ -1,5 +1,7 @@
 ## Future Releases
-The next major version of Katana is part of the ASP.NET vNext project on GitHub, including support for ASP.NET MVC, Web API, and SignalR. See https://github.com/aspnet/home for details. Here is a list of Katana components and where you can find their next version:
+Many of the components, features, and models of Katana are now part of the ASP.NET Core project on GitHub. See https://github.com/aspnet/home for details. We still plan to release updates to Katana itself to address common problems and keeping it up-to-date.
+
+Here is a list of Katana components and where you can find their ASP.NET Core counterparts:
 * Microsoft.Owin - https://github.com/aspnet/HttpAbstractions
 * Microsoft.Owin.Diagnostics - https://github.com/aspnet/Diagnostics
 * Microsoft.Owin.FileSystems - https://github.com/aspnet/filesystem

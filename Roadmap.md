@@ -12,6 +12,9 @@ Here is a list of Katana components and where you can find their ASP.NET Core co
 * Microsoft.Owin.Host.SystemWeb - https://github.com/aspnet/iisintegration
 * Microsoft.Owin.Cors - https://github.com/aspnet/cors
 
+## 4.0.0 Release (mid-2017)
+* TBD
+
 ## 3.0.0 Release (August 2014)
 * WS-Federation - Middleware component supporting the WS-Federation protocol for federated identity in an OWIN pipeline.
 * OpenID Connect - Middleware component supporting the OpenID Connect protocol for federated identity in an OWIN pipeline.

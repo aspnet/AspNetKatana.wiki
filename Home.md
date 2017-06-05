@@ -16,7 +16,7 @@ These [[Hello World]] instructions will help you set up an Katana based project 
 See [[Configuration]]
 
 ## API docs
-See [MSDN](https://msdn.microsoft.com/en-us/library/microsoft.owin(v=vs.113).aspx).
+See [MSDN](https://msdn.microsoft.com/en-us/library/mt152002(v=vs.113).aspx).
 
 ## Self-host HTTPS/SSL
 See [[Selfhosting]]

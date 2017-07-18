@@ -21,6 +21,11 @@ Here is a list of Katana components and where you can find their ASP.NET Core co
 * Bug fixes
 * See [preview1](https://github.com/aspnet/AspNetKatana/issues?utf8=%E2%9C%93&q=milestone%3A3.1.0-preview1) and [rtw](https://github.com/aspnet/AspNetKatana/issues?utf8=%E2%9C%93&q=milestone%3A3.1.0)
 
+## 3.0.1 Release (February 2015)
+* Update the OAuth providers (Facebook)
+* Bug fixes
+* See [issues](https://katanaproject.codeplex.com/workitem/list/advanced?keyword=&status=All&type=All&priority=All&release=3.0.1&assignedTo=All&component=All&sortField=Id&sortDirection=Descending&page=0&reasonClosed=All)
+
 ## 3.0.0 Release (August 2014)
 * WS-Federation - Middleware component supporting the WS-Federation protocol for federated identity in an OWIN pipeline.
 * OpenID Connect - Middleware component supporting the OpenID Connect protocol for federated identity in an OWIN pipeline.

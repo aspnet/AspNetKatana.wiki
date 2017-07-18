@@ -12,10 +12,14 @@ Here is a list of Katana components and where you can find their ASP.NET Core co
 * Microsoft.Owin.Host.SystemWeb - https://github.com/aspnet/iisintegration
 * Microsoft.Owin.Cors - https://github.com/aspnet/cors
 
-## 4.0.0 Release (mid-2017)
-* Update the OAuth providers (Facebook, Microsoft, Twitter, Google)
+## 4.0.0 Release (Q3 2017)
 * Update the IdentityModel dependencies
 * Address other common customer [issues](https://github.com/aspnet/AspNetKatana/issues?q=is%3Aissue+milestone%3A4.0.0-alpha1).
+
+## 3.1.0 Release (April 2017)
+* Update the OAuth providers (Facebook, Microsoft, Twitter, Google)
+* Bug fixes
+* See [preview1](https://github.com/aspnet/AspNetKatana/issues?utf8=%E2%9C%93&q=milestone%3A3.1.0-preview1) and [rtw](https://github.com/aspnet/AspNetKatana/issues?utf8=%E2%9C%93&q=milestone%3A3.1.0)
 
 ## 3.0.0 Release (August 2014)
 * WS-Federation - Middleware component supporting the WS-Federation protocol for federated identity in an OWIN pipeline.

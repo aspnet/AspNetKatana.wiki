@@ -4,7 +4,7 @@ Katana layers the OWIN abstraction on top of the System.Web object model. For in
 
 ## Problem
 
-In OWIN, the response headers collection is the primary storage location for response cookies. System.Web however stores response cookies in a separate HttpContext.Response.Cookies collection and then writes them out to the Response.Headers collection just before sending the response.  This can cause a conflict if OWIN if both approaches are used on the same request, as the Response.Cookies collection will overwrite any cookies set via the OWIN response headers. See https://katanaproject.codeplex.com/workitem/197 for additional details.
+In OWIN, the response headers collection is the primary storage location for response cookies. System.Web however stores response cookies in a separate HttpContext.Response.Cookies collection and then writes them out to the Response.Headers collection just before sending the response.  This can cause a conflict if OWIN if both approaches are used on the same request, as the Response.Cookies collection will overwrite any cookies set via the OWIN response headers. See https://web.archive.org/web/20170912171644/https://katanaproject.codeplex.com/workitem/197 for additional details.
 
 ## Common Causes
 In Katana it's common to write cookies out using the CookieAuthenticationMiddlware or the OwinResponse.Cookies API.  In System.Web the SessionStateModule will set a response cookie if the user session is created on that request.
@@ -108,4 +108,4 @@ Workarounds fall into two categories. One is to re-configure System.Web so it av
 ```
 
 ## The Future
-This issue has already been addressed in the next version of Katana (ASP.NET 5) where the storage of response cookies has been standardized to always store them in the response header collection.
+This issue has already been addressed in the next version of Katana (ASP.NET Core) where the storage of response cookies has been standardized to always store them in the response header collection.

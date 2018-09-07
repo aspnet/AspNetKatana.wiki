@@ -14,6 +14,7 @@ Here is a list of Katana components and where you can find their ASP.NET Core co
 
 ## 4.0.0 Release (February 2018)
 * _Breaking_ Update the IdentityModel dependencies to [5.2.0](https://github.com/aspnet/AspNetKatana/pull/21).
+* _Breaking_ Require targeting .NET 4.5.1 (rather than the previous 4.5.0).
 * Address other common customer issues: [alpha1](https://github.com/aspnet/AspNetKatana/issues?q=is%3Aissue+milestone%3A4.0.0-alpha1), [preview1](https://github.com/aspnet/AspNetKatana/issues?q=is%3Aissue+milestone%3A4.0.0-preview1), [RTM](https://github.com/aspnet/AspNetKatana/issues?q=is%3Aissue+milestone%3A4.0.0).
 
 ## 3.1.0 Release (April 2017)

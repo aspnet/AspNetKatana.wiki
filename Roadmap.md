@@ -12,6 +12,11 @@ Here is a list of Katana components and where you can find their ASP.NET Core co
 * Microsoft.Owin.Host.SystemWeb - https://github.com/aspnet/iisintegration
 * Microsoft.Owin.Cors - https://github.com/aspnet/cors
 
+## 4.0.1 Release (January 2019)
+* React to changes in Google login. https://github.com/aspnet/AspNetKatana/issues/251
+* Revert minimum TFM from .NET 4.5.1 to the previous 4.5.0. https://github.com/aspnet/AspNetKatana/issues/171
+* Various packaging fixes. https://github.com/aspnet/AspNetKatana/issues?q=is%3Aissue+milestone%3A4.0.1+is%3Aclosed
+
 ## 4.0.0 Release (February 2018)
 * _Breaking_ Update the IdentityModel dependencies to [5.2.0](https://github.com/aspnet/AspNetKatana/pull/21).
 * _Breaking_ Require targeting .NET 4.5.1 (rather than the previous 4.5.0).

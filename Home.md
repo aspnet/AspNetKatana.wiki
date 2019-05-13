@@ -10,13 +10,13 @@ Also included is a OwinHost.exe for running self-host servers (like HttpListener
 
 ## How do I run my Katana app or framework?
 
-These [[Hello World]] instructions will help you set up an Katana based project and then author and deploy an Katana based app.  For additional samples see http://aspnet.codeplex.com/.
+These [[Hello World]] instructions will help you set up an Katana based project and then author and deploy an Katana based app.
 
 ## Configuration
 See [[Configuration]]
 
 ## API docs
-See [MSDN](https://msdn.microsoft.com/en-us/library/mt152002(v=vs.113).aspx).
+See [docs](https://docs.microsoft.com/en-us/previous-versions/aspnet/mt152002(v=vs.113)).
 
 ## Self-host HTTPS/SSL
 See [[Selfhosting]]

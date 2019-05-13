@@ -1,6 +1,6 @@
 ## How do I run my Katana based app or framework?
 
-These instructions will help you set up an Katana based project and then author and deploy an Katana based app.  For additional samples see http://aspnet.codeplex.com/.
+These instructions will help you set up an Katana based project and then author and deploy an Katana based app.  For additional samples see [these docs](https://docs.microsoft.com/en-us/aspnet/aspnet/overview/owin-and-katana/getting-started-with-owin-and-katana).
 
 In VS 2015:  
 From the menu, click: *File* -> *New* -> *Project...*

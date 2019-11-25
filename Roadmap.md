@@ -1,16 +1,9 @@
 ## Future Releases
-Many of the components, features, and models of Katana are now part of the ASP.NET Core project on GitHub. See https://github.com/aspnet/home for details. We still plan to release updates to Katana itself to address common problems and keeping it up-to-date.
+Many of the components, features, and models of Katana are now part of the ASP.NET Core project on GitHub. See https://github.com/aspnet/AspNetCore for details. We still plan to release updates to Katana itself to address common problems and keeping it up-to-date.
 
-Here is a list of Katana components and where you can find their ASP.NET Core counterparts:
-* Microsoft.Owin - https://github.com/aspnet/HttpAbstractions
-* Microsoft.Owin.Diagnostics - https://github.com/aspnet/Diagnostics
-* Microsoft.Owin.FileSystems - https://github.com/aspnet/filesystem
-* Microsoft.Owin.StaticFiles - https://github.com/aspnet/staticfiles
-* Microsoft.Owin.Hosting, Microsoft.Owin.Testing, OwinHost - https://github.com/aspnet/hosting
-* Microsoft.Owin.Security.* - https://github.com/aspnet/Security
-* Microsoft.Owin.Host.HttpListener - https://github.com/aspnet/HttpSysServer
-* Microsoft.Owin.Host.SystemWeb - https://github.com/aspnet/iisintegration
-* Microsoft.Owin.Cors - https://github.com/aspnet/cors
+## 4.1.0 Release (November 2019)
+* Code flow support for OpenIdConnect - https://github.com/aspnet/AspNetKatana/pull/297
+* SameSite support - https://github.com/aspnet/AspNetKatana/pull/308
 
 ## 4.0.1 Release (January 2019)
 * React to changes in Google login. https://github.com/aspnet/AspNetKatana/issues/251

@@ -16,7 +16,7 @@ Unfortunately there is no general purpose solution to the problem. The set-cooki
 Workarounds fall into two categories. One is to re-configure System.Web so it avoids using the Response.Cookies collection and overwriting the OWIN cookies.  The other approach is to re-configure the affected OWIN components so they write cookies directly to System.Web's Response.Cookies collection.
 * Ensure session is established prior to authentication: The conflict between System.Web and Katana cookies is per request, so it may be possible for the application to establish the session on some request prior to the authentication flow.  This should be easy to do when the user first arrives, but it may be harder to guarantee later when the session or auth cookies expire and/or need to be refreshed.
 * Disable the SessionStateModule - If the application is not relying on session information, but the session module is still setting a cookie that causes the above conflict, then you may consider disabling the session state module.
-* Reconfigure the CookieAuthenticationMiddleware to write directly to System.Web's cookie collection.
+* Reconfigure the CookieAuthenticationMiddleware to write directly to System.Web's cookie collection. You may also need to do this for other components that write cookies such as OpenIdConnectAuthenticationOptions.CookieManager.
 ```
             app.UseCookieAuthentication(new CookieAuthenticationOptions
             {

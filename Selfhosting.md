@@ -1,5 +1,5 @@
 ## Getting started
-The simplest way to get started with self-host is to create a new console app and install the Microsoft.Owin.SelfHost nuget package.  The [ReadMe.txt](https://github.com/aspnet/AspNetKatana/tree/dev/src/Microsoft.Owin.SelfHost) included in that package has the code you need to get started.
+The simplest way to get started with self-host is to create a new console app and install the Microsoft.Owin.SelfHost nuget package.  The [ReadMe.txt](https://github.com/aspnet/AspNetKatana/tree/main/src/Microsoft.Owin.SelfHost) included in that package has the code you need to get started.
 
 ## Configuring the system
 

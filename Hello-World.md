@@ -1,4 +1,4 @@
-## How do I run my Katana based app or framework?
+## Run in IIS/Express
 
 These instructions will help you set up an Katana based project and then author and deploy an Katana based app.  For additional samples see [these docs](https://docs.microsoft.com/en-us/aspnet/aspnet/overview/owin-and-katana/getting-started-with-owin-and-katana).
 
@@ -27,23 +27,33 @@ public void Configuration(IAppBuilder app)
 
 You can now "F5" to run and should see a simple welcome page running on System.Web (ASP.NET).
 
-## How do I run my Katana based app on HttpListener?
+## Run with OwinHost.exe
 
-These instructions will help you install and run an OWIN HttpListener server using Chocolatey and Katana.
+Follow the instructions for IIS/Express above to create a web application with a Startup class.
 
-Start with the same application you wrote above.
+Install the `OwinHost` nuget package.
 
-To install Chocolatey http://chocolatey.org/ run the following from the command line:
+Go to the Project Properties page, Web, Servers, and change the dropdown from `IIS Express` to `OwinHost`.
 
-```@powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('http://bit.ly/psChocInstall'))" && SET PATH=%PATH%;%systemdrive%\chocolatey\bin```
+Run the app by pressing F5.
 
-To install OwinHost.exe, run:
-`cinst OwinHost -pre`
+## Run from a console app
 
-Run the self-host app:
-Open an CMD prompt
-CD into the base directory of your web app
-And run:
- `OwinHost`
+Create a console application.
 
-Browse to the default url: <http://localhost:5000/>
+Install the `Microsoft.Owin.SelfHost` nuget package.
+
+Add the same Startup class as shown above.
+
+In Program.cs add the `using Microsoft.Owin.Hosting;`
+
+In Main add:
+```
+using (WebApp.Start<Startup>("http://localhost:12345"))
+{
+    Console.WriteLine("Listening on http://localhost:12345");
+    Console.ReadLine();
+}
+```
+
+Run the application by pressing F5, and open the browser to `http://localhost:12345`.

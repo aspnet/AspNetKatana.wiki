@@ -1,5 +1,7 @@
 ## Future Releases
-Many of the components, features, and models of Katana are now part of the ASP.NET Core project on GitHub. See https://github.com/aspnet/AspNetCore for details. We still plan to release updates to Katana itself to address common problems and keeping it up-to-date.
+Many of the components, features, and models of Katana are now part of the ASP.NET Core project on GitHub. See https://github.com/dotnet/AspNetCore for details. We still plan to release updates to Katana itself to address common problems and keeping it up-to-date.
+
+Further releases of these components are now documented at https://github.com/aspnet/AspNetKatana/releases/
 
 ## 4.1.0 Release (November 2019)
 * Code flow support for OpenIdConnect - https://github.com/aspnet/AspNetKatana/pull/297
